@@ -1,0 +1,72 @@
+{
+  "name": "dsh-sm-nv",
+  "version": "0.2.0",
+  "description": "Windows desktop control for DeepSeek Harness: window-bound screenshots and AX trees, observation-bound coordinates, background pointer injection, frame-diff verification, per-app authorization and Esc pause.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "engine/scripts",
+    "engine/skills",
+    "locale/*.json",
+    "docs",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "engines": {
+      "dsh": ">=0.2.0-rc.2"
+    }
+  },
+  "scripts": {
+    "vendor": "node scripts/vendor-engine.mjs",
+    "smoke": "node test/plugin-smoke.mjs",
+    "smoke:codex": "node test/codex-contract-smoke.mjs",
+    "test": "node test/codex-contract-smoke.mjs && node test/plugin-smoke.mjs",
+    "pack:check": "npm pack --dry-run"
+  },
+  "os": [
+    "win32"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "Nexlvi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nexlvi/DSH-SM-NV.git"
+  },
+  "homepage": "https://github.com/Nexlvi/DSH-SM-NV#readme",
+  "bugs": {
+    "url": "https://github.com/Nexlvi/DSH-SM-NV/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "windows",
+    "computer-use",
+    "computer-control",
+    "desktop-automation",
+    "ui-automation",
+    "screenshot",
+    "cordis"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

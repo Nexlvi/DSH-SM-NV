@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH-SM-NV · Computer Control",
+    "description": "DSH-SM-NV: Windows computer control with a Codex-style observation contract. desktop_read state returns an observation_id with a window screenshot and optional AX tree; coordinate/element steps must cite the latest observation. Background pointer input by default, verdict screenshots with frame diff, optional fresh AX state, Win key blocked and password fields refused."
+  }
+}

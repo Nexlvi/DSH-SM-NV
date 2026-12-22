@@ -1,0 +1,4 @@
+- insert:
+    - id: computer-control
+      name: dsh-sm-nv
+      config: {}

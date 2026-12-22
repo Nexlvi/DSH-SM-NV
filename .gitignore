@@ -1,0 +1,22 @@
+# Local/runtime artifacts
+engine/runtime/
+runtime/
+node_modules/
+*.log
+*.tgz
+*.sig
+
+# Screenshots and local captures
+*.png
+*.jpg
+*.jpeg
+*.webp
+!assets/**
+!docs/**/*.png
+!docs/**/*.svg
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

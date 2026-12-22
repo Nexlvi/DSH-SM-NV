@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH-SM-NV · 电脑控制",
+    "description": "DSH-SM-NV：Codex 式观察契约的 Windows 电脑控制。desktop_read state 签发 observation_id + 窗口截图 + AX 树，坐标/元素必须引用最新观察；默认后台注入、不抢前台；动作后回传帧差分截图/可选新树；Win 键默认拦截、密码框不代填；橙色光晕、Esc 暂停恢复。"
+  }
+}
